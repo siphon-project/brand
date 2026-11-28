@@ -1,0 +1,16 @@
+/* SIPhon family tokens. Values match the files in mark/, wordmark/ and repo/. */
+:root {
+  --siphon-ink: #11161c;
+  --siphon-accent: #e8541e;
+  --siphon-white: #ffffff;
+  --siphon-ground: #f3f4f6;
+  --siphon-muted: #4b5563;
+  /* muted text on an ink ground (the repo suffix in reversed lockups) */
+  --siphon-muted-on-dark: #9ca3af;
+
+  --siphon-font-display: "Space Grotesk", system-ui, sans-serif;
+  --siphon-font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* wordmark: "SIP" at 700, "hon" at 400 */
+  --siphon-wordmark-spacing: -0.04em;
+}

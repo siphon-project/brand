@@ -1,0 +1,20 @@
+{
+  "color": {
+    "ink": "#11161C",
+    "accent": "#E8541E",
+    "white": "#FFFFFF",
+    "ground": "#F3F4F6",
+    "muted": "#4B5563",
+    "mutedOnDark": "#9CA3AF"
+  },
+  "font": {
+    "display": "\"Space Grotesk\", system-ui, sans-serif",
+    "mono": "\"JetBrains Mono\", ui-monospace, \"SFMono-Regular\", Menlo, monospace"
+  },
+  "wordmark": {
+    "letterSpacing": "-0.04em",
+    "sipWeight": 700,
+    "honWeight": 400,
+    "suffixWeight": 500
+  }
+}
