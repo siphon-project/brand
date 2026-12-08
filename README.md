@@ -31,6 +31,7 @@ Everything is vector first. Text in every SVG is converted to outlines, so nothi
 | siphon-sip | /sip | `repo/siphon-sip.svg` | `header/siphon-sip.svg` |
 | siphon-rtp | /rtp | `repo/siphon-rtp.svg` | `header/siphon-rtp.svg` |
 | siphon-pbx | /pbx | `repo/siphon-pbx.svg` | `header/siphon-pbx.svg` |
+| siphon-sbc | /sbc | `repo/siphon-sbc.svg` | `header/siphon-sbc.svg` |
 | siphon-sigtran | /sigtran | `repo/siphon-sigtran.svg` | `header/siphon-sigtran.svg` |
 | siphon-http | /http | `repo/siphon-http.svg` | `header/siphon-http.svg` |
 | siphon-smpp | /smpp | `repo/siphon-smpp.svg` | `header/siphon-smpp.svg` |
