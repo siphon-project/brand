@@ -43,6 +43,7 @@ REPOS = [
     ("siphon-sip", "/sip"),
     ("siphon-rtp", "/rtp"),
     ("siphon-pbx", "/pbx"),
+    ("siphon-sbc", "/sbc"),
     ("siphon-sigtran", "/sigtran"),
     ("siphon-http", "/http"),
     ("siphon-smpp", "/smpp"),
